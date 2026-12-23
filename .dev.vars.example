@@ -1,0 +1,9 @@
+# Copy to .dev.vars for local development (never commit .dev.vars)
+VOTER_SALT=change-me-to-a-long-random-secret-in-production
+# Admin password for /admin moderation console
+ADMIN_TOKEN=change-me-to-a-strong-admin-password
+# Optional: enable Cloudflare Turnstile verification in production
+# TURNSTILE_SECRET_KEY=your-turnstile-secret-key
+# Optional: enable one-time cached Top Replies & Quotes snapshots via twitterapi.io ($0.15 / 1,000 tweets)
+# TWITTERAPI_IO_KEY=your-twitterapi-io-key
+
